@@ -1,0 +1,32 @@
+workspace "games"
+
+environment {
+    // This tells the DMS shell and all apps to use English for dates/time
+    "LC_TIME" "en_GB.UTF-8"
+    DISPLAY ":1"
+}
+
+binds {
+    Mod+Shift+S { spawn "/home/milo/.local/bin/shot-save"; }
+
+    Print { spawn "/home/milo/.local/bin/shot-win"; }
+}
+
+spawn-at-startup "xwayland-satellite"
+
+include "./cfg/autostart.kdl"
+include "./cfg/keybinds.kdl"
+include "./cfg/input.kdl"
+include "./cfg/display.kdl"
+include "./cfg/layout.kdl"
+include "./cfg/rules.kdl"
+include "./cfg/misc.kdl"
+
+include "dms/outputs.kdl"
+
+include "dms/cursor.kdl"
+include "dms/binds.kdl"
+
+include "./cfg/colors.kdl"
+
+include "dms/windowrules.kdl"

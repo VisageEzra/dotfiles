@@ -1,0 +1,12 @@
+* {
+    /* Main Background */
+    bg:      #1b1206cc;
+    /* Unselected Font (White as requested) */
+    fg:      #ffffff;
+    /* Unselected Box/Background (Gray) */
+    gray:    #444444aa;
+    /* The Matugen Highlight (Tonal Spot) */
+    accent:  #ffb3b0;
+    /* Font color when selected (Dark as requested) */
+    sel-fg:  #5f1318;
+}

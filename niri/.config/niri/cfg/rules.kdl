@@ -1,0 +1,27 @@
+    window-rule {
+        geometry-corner-radius 8 // Set every window radius to 20
+        draw-border-with-background false
+        clip-to-geometry true
+    }
+
+    layer-rule {
+        match namespace="^noctalia-wallpaper*"
+        place-within-backdrop true
+    }
+
+    window-rule {
+        // Matches the Steam client and any games launched via Steam
+        match app-id=r#"^steam.*$"#
+        // match app-id=r#"^steam_app_\d+S"#
+
+        match title=r#"^Steam.*$"#
+
+        // 1. Always open on a workspace named "games"
+        open-on-workspace "games"
+
+        // 2. Always start in Fullscreen mode
+        open-fullscreen true
+
+        // 3. Keep it "Stealth" (no borders or gaps in the gaming zone)
+        draw-border-with-background false
+    }

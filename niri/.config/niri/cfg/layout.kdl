@@ -1,0 +1,21 @@
+    layout {
+        gaps 8 // Gap between windows
+        center-focused-column "never" // Don’t auto-center focused column
+
+        background-color "transparent" // <- needed for noctalia-shell to set wallpaper
+
+        preset-column-widths {
+            proportion 0.5
+            proportion 0.66667
+            proportion 1.0
+        }
+
+        struts {}
+
+        focus-ring {
+             width 2.8 // Leave active-color here; DMS will override it with Matugen
+            // active-color "#23872D"
+
+
+        }
+    }
